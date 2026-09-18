@@ -1,0 +1,26 @@
+# Virtual environment
+.venv/
+venv/
+
+# Python cache and test artifacts
+__pycache__/
+*.py[cod]
+*.pytest_cache/
+.mypy_cache/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Local data generated from the IBM source
+data/raw/*.csv
+data/processed/*.csv
+
+# Fitted model artifacts are generated locally by the training notebook
+models/*.pkl
+
+# Secrets and local settings
+.env
+.env.*
+
+# Operating system files
+.DS_Store
